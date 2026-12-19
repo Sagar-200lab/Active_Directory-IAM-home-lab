@@ -520,7 +520,7 @@ to demonstrate practical implementation.
 
 | Evidence | Status |
 |---|---|
-| Memory allocation | Captured |
+| Memory allocation | Published|
 | Processor configuration | Captured |
 | NVMe virtual disk configuration | Captured |
 | CD/DVD configuration | Pending |
@@ -531,6 +531,18 @@ to demonstrate practical implementation.
 
 Personal directory paths and other sensitive
 information will be redacted before publication.
+
+### 10.1 Virtual Machine Memory Allocation
+
+The screenshot below verifies the allocation of
+4 GB (4096 MB) of RAM to the Windows Server 2022
+virtual machine in VMware Workstation Pro.
+
+![Virtual Machine Memory Allocation](screenshots/01-memory-allocation.png)
+
+**Figure 1:** Verified memory allocation of 4 GB
+for the DC01 virtual machine.
+
 
 ## 11. Implementation Outcome
 
