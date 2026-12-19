@@ -521,7 +521,7 @@ to demonstrate practical implementation.
 | Evidence | Status |
 |---|---|
 | Memory allocation | Published|
-| Processor configuration | Captured |
+| Processor configuration | Published |
 | NVMe virtual disk configuration | Captured |
 | CD/DVD configuration | Pending |
 | NAT network adapter configuration | Pending |
@@ -542,6 +542,45 @@ virtual machine in VMware Workstation Pro.
 
 **Figure 1:** Verified memory allocation of 4 GB
 for the DC01 virtual machine.
+
+### 10.2 Virtual Machine Processor Configuration
+
+Configured the virtual machine with one virtual processor
+socket and two cores, providing a total of two virtual
+CPUs (vCPUs).
+
+This configuration was selected to support Windows Server
+2022, Active Directory Domain Services (AD DS), DNS, and
+identity and access management operations while maintaining
+efficient utilization of the physical host's CPU resources.
+
+Nested virtualization, virtual CPU performance counters,
+and virtual IOMMU were left disabled because they were
+not required for the intended IAM lab operations.
+
+![Virtual Machine Processor Configuration](screenshots/02-processor-configuration.png)
+
+
+### 10.2 Virtual Machine Processor Configuration
+
+Configured the virtual machine with one virtual processor
+socket and two cores, providing a total of two virtual
+CPUs (vCPUs).
+
+This configuration was selected to support Windows Server
+2022, Active Directory Domain Services (AD DS), DNS, and
+identity and access management operations while maintaining
+efficient utilization of the physical host's CPU resources.
+
+Nested virtualization, virtual CPU performance counters,
+and virtual IOMMU were left disabled because they were
+not required for the intended IAM lab operations.
+
+![Virtual Machine Processor Configuration](screenshots/02-processor-configuration.png)
+
+**Figure 2:** Virtual machine processor configuration
+one virtual processor socket and two virtual cores.
+
 
 
 ## 11. Implementation Outcome
