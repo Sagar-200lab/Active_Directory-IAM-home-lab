@@ -523,7 +523,7 @@ to demonstrate practical implementation.
 | Memory allocation | Published|
 | Processor configuration | Published |
 | NVMe virtual disk configuration | Published |
-| CD/DVD configuration | Pending |
+| CD/DVD configuration | Published |
 | NAT network adapter configuration | Pending |
 | UEFI firmware configuration | Pending |
 | Windows Server desktop | Pending |
@@ -600,6 +600,30 @@ for easier storage management and portability.
 
 **Figure 3:** NVMe virtual disk configuration showing
 the allocated storage capacity and disk properties.
+
+### 10.4 Virtual CD/DVD Configuration
+
+Configured a virtual CD/DVD drive using the SATA interface
+to mount the Windows Server 2022 Evaluation ISO as
+bootable installation media.
+
+This configuration enabled operating system installation
+directly from an ISO image without requiring a physical
+optical drive.
+
+Following successful operating system installation, the
+virtual CD/DVD drive was disconnected, and the Connect
+at Power On option was disabled to prevent unintended
+booting from the installation media.
+
+The ISO image remains configured for future maintenance,
+recovery, or operating system reinstallation if required.
+
+![Virtual CD/DVD Configuration](screenshots/04-cd-dvd-configuration.png)
+
+**Figure 4:** Virtual SATA CD/DVD configuration showing
+ISO-based installation media and disabled automatic
+connection at startup.
 
 
 
