@@ -522,7 +522,7 @@ to demonstrate practical implementation.
 |---|---|
 | Memory allocation | Published|
 | Processor configuration | Published |
-| NVMe virtual disk configuration | Captured |
+| NVMe virtual disk configuration | Published |
 | CD/DVD configuration | Pending |
 | NAT network adapter configuration | Pending |
 | UEFI firmware configuration | Pending |
@@ -578,8 +578,29 @@ not required for the intended IAM lab operations.
 
 ![Virtual Machine Processor Configuration](screenshots/02-processor-configuration.png)
 
-**Figure 2:** Virtual machine processor configuration
+**Figure 2:** Virtual machine processor configuration showing
 one virtual processor socket and two virtual cores.
+
+### 10.3 NVMe Virtual Disk Configuration
+
+Configured a 60 GB virtual disk using the NVMe storage
+interface to support Windows Server 2022, Active Directory
+Domain Services (AD DS), DNS, and IAM lab operations.
+
+Dynamic storage allocation was selected to optimize
+physical host storage utilization by allowing the virtual
+disk to grow as data is written rather than allocating
+the entire 60 GB upfront.
+
+The virtual disk was configured using VMware's Virtual
+Machine Disk (VMDK) format and split into multiple files
+for easier storage management and portability.
+
+![NVMe Virtual Disk Configuration](screenshots/03-virtual-disk-configuration.png)
+
+**Figure 3:** NVMe virtual disk configuration showing
+the allocated storage capacity and disk properties.
+
 
 
 
